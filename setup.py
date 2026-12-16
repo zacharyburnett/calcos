@@ -38,13 +38,13 @@ if WITH_LIMITED_API:
     MACROS.append(
         (
             "Py_LIMITED_API",
-            0x030B0000  # PY_VERSION_HEX for 3.11
+            0x030C0000  # PY_VERSION_HEX for 3.12
             if BEFORE_PYTHON_315
             else 0x030F0000,  # PY_VERSION_HEX for 3.15,
         )
     )
     SETUPTOOLS_OPTIONS["bdist_wheel"] = {
-        "py_limited_api": "cp311" if BEFORE_PYTHON_315 else "cp315"
+        "py_limited_api": "cp312" if BEFORE_PYTHON_315 else "cp315"
     }
 
 setup(

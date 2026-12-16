@@ -1,7 +1,7 @@
 [project]
 name = "calcos"
 description = "Calibration software for COS (Cosmic Origins Spectrograph)"
-requires-python = ">=3.10"
+requires-python = ">=3.12"
 authors = [
   { name = "Phil Hodge" },
   { name = "Robert Jedrzejewski" },
@@ -33,7 +33,7 @@ requires = [
   "setuptools>=61.2",
   "setuptools_scm[toml]>=3.4",
   "wheel",
-  "numpy>=2.0.0",
+  "numpy>=2.5",
 ]
 build-backend = "setuptools.build_meta"
 
@@ -41,7 +41,7 @@ build-backend = "setuptools.build_meta"
 # because Stable ABI3 and Stable ABI3t were released staggered,
 # we need to build for three versions of Python here;
 build = [
-    "cp311-*", # ABI3, covers Pythons 3.11, 3.12, 3.13, and 3.14
+    "cp312-*", # ABI3, covers Pythons 3.12, 3.13, and 3.14
     "cp314t-*", # specific to 3.14t
     "cp315t-*", # ABI3t, covers Pythons 3.15, 3.15t, and all future Python versions
 ]
